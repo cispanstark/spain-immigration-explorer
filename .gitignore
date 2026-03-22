@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# ETL
+etl/data/spain-immigration.db
+etl/data/cache/
+etl/.venv/

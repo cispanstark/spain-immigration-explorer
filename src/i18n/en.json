@@ -1,0 +1,34 @@
+{
+  "app": {
+    "title": "Immigration in Spain",
+    "subtitle": "Foreign population data explorer"
+  },
+  "filters": {
+    "year": "Year",
+    "region": "Autonomous Community",
+    "allRegions": "All Spain",
+    "continent": "Continent",
+    "allContinents": "All continents"
+  },
+  "kpi": {
+    "totalForeign": "Foreign population",
+    "yoyChange": "Year-over-year change",
+    "topNationality": "Top nationality",
+    "totalRegions": "Autonomous Communities"
+  },
+  "charts": {
+    "mapTitle": "Foreign population by CCAA",
+    "timeTitle": "Immigration flows over time",
+    "nationalitiesTitle": "Top nationalities",
+    "continentsTitle": "Distribution by continent",
+    "tableTitle": "Detailed data",
+    "population": "Population",
+    "flows": "Flows",
+    "nationality": "Nationality",
+    "continent": "Continent",
+    "noData": "No data available"
+  },
+  "language": {
+    "toggle": "Español"
+  }
+}

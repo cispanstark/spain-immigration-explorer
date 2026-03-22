@@ -1,0 +1,34 @@
+{
+  "app": {
+    "title": "Inmigración en España",
+    "subtitle": "Explorador de datos de población extranjera"
+  },
+  "filters": {
+    "year": "Año",
+    "region": "Comunidad Autónoma",
+    "allRegions": "Toda España",
+    "continent": "Continente",
+    "allContinents": "Todos los continentes"
+  },
+  "kpi": {
+    "totalForeign": "Población extranjera",
+    "yoyChange": "Variación interanual",
+    "topNationality": "Principal nacionalidad",
+    "totalRegions": "Comunidades Autónomas"
+  },
+  "charts": {
+    "mapTitle": "Población extranjera por CCAA",
+    "timeTitle": "Evolución temporal de flujos migratorios",
+    "nationalitiesTitle": "Top nacionalidades",
+    "continentsTitle": "Distribución por continente",
+    "tableTitle": "Datos detallados",
+    "population": "Población",
+    "flows": "Flujos",
+    "nationality": "Nacionalidad",
+    "continent": "Continente",
+    "noData": "Sin datos disponibles"
+  },
+  "language": {
+    "toggle": "English"
+  }
+}
